@@ -167,7 +167,9 @@ export function App() {
       {error && <p role="alert">{error}</p>}
       <h1>Weather Dashboard</h1>
       <ErrorBoundary>
-        {cityData && <WeatherCard city={cityData} />}
+        {cityData && weatherData && searchParams && (
+          <WeatherCard city={cityData} weather={weatherData} units={searchParams.units} />
+        )}{' '}
         <ErrorTrigger />
       </ErrorBoundary>
 
@@ -205,14 +207,6 @@ export function App() {
           </button>
         </div>
       ))}
-      {weatherData && (
-        <div>
-          <p>Температура: {weatherData.temperature_2m}°</p>
-          <p>Ощущается: {weatherData.apparent_temperature}°</p>
-          <p>Влажность: {weatherData.relative_humidity_2m}%</p>
-          <p>Ветер: {weatherData.wind_speed_10m}</p>
-        </div>
-      )}
     </main>
   );
 }

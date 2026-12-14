@@ -166,3 +166,24 @@
   - Lines: 28.97% → 85.98%
 - **Result:** All configured coverage thresholds are met.
 - **Deferred:** Detailed study of the implemented tests, additional custom hook tests, weather API error scenarios, stale response handling and UI improvements.
+
+## 2026-12-14 — Temperature units behavior
+
+- **Options considered:** Instant unit conversion or applying selected units on search submission.
+- **Decision & justification:** Apply selected units on search submission because it is more logical to send a request with the desired measurement units.
+- **Expected behavior:** Saved locations retain their original measurement units independently of subsequent searches.
+
+## 2026-12-14 — Weather card and measurement units
+
+- **Did:** Improved temperature and wind speed unit labels. Consolidated geographical information and current weather into WeatherCard.
+- **Decision & justification:** Apply measurement units on search submission to send a request with the desired units.
+- **Concepts explained:** Component decomposition, typed props, conditional rendering and separation of responsibilities.
+
+## 2026-12-14 — Weather card refactoring and regression testing
+
+- **Did:** Consolidated geographical information and weather data into the WeatherCard component.
+- **Decision & justification:** Display all information about the selected city together for better usability.
+- **Improved:** Temperature and wind speed measurement unit labels.
+- **Testing:** Updated metric and imperial test assertions to reflect the new display format.
+- **Concepts explained:** Component decomposition, typed props, separation of responsibilities and regression testing.
+- **Deferred:** Visual design improvements.

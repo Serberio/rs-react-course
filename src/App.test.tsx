@@ -40,7 +40,7 @@ describe('App', () => {
 
     fireEvent.click(screen.getByRole('button', { name: 'Поиск' }));
 
-    expect(await screen.findByText('Температура: 25°')).toBeInTheDocument();
+    expect(await screen.findByText('Температура: 25°C')).toBeInTheDocument();
   });
   it('saves a city to saved locations', async () => {
     localStorage.clear();
@@ -183,8 +183,7 @@ describe('App', () => {
 
     fireEvent.click(screen.getByRole('button', { name: 'Поиск' }));
 
-    expect(await screen.findByText('Температура: 77°')).toBeInTheDocument();
-
+    expect(await screen.findByText('Температура: 77°F')).toBeInTheDocument();
     expect(getWeather).toHaveBeenCalledWith(mockCity.latitude, mockCity.longitude, 'imperial');
 
     fireEvent.click(
