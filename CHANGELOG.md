@@ -187,3 +187,20 @@
 - **Testing:** Updated metric and imperial test assertions to reflect the new display format.
 - **Concepts explained:** Component decomposition, typed props, separation of responsibilities and regression testing.
 - **Deferred:** Visual design improvements.
+
+## 2026-12-14 — Basic UI improvements
+
+- **Did:** Added App.css and improved the application layout.
+- **Improved:** Unified input, select and button heights, spacing, typography and saved city cards.
+- **Decision & justification:** Used a separate CSS file to keep presentation separate from React logic.
+- **Concepts explained:** CSS selectors, className, Flexbox, gap, margin, padding and box-sizing.
+- **Scope:** UI improvements only. Application logic remains unchanged.
+- **Deferred:** Full visual redesign.
+
+## 2026-12-14 — Test isolation and UI regression fixes
+
+- **Did:** Fixed duplicated action buttons in saved city cards.
+- **Improved:** Test isolation using beforeEach, vi.resetAllMocks and localStorage.clear.
+- **Decision & justification:** Reset mock implementations and stored data before each test to prevent interference between tests.
+- **Concepts explained:** Test isolation, mock lifecycle and regression testing.
+- **Result:** Coverage checks passed.

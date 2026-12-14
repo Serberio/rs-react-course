@@ -14,6 +14,7 @@ export function SearchBar({ onSearch }: SearchBarProps) {
   return (
     <div>
       <h3>Поиск города</h3>
+      <div className="search-controls"></div>
       <input type="text" value={city} onChange={(event) => setCity(event.target.value)} />
       <select
         value={units}

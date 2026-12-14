@@ -7,6 +7,7 @@
  * you go, and record each decision in CHANGELOG.md.
  */
 import { useState, useEffect } from 'react';
+import './App.css';
 import { SearchBar } from './components/SearchBar.tsx';
 import { searchCity, getWeather } from './services/weatherApi.ts';
 import { WeatherCard } from './components/WeatherCard.tsx';
@@ -185,7 +186,7 @@ export function App() {
       )}
       <h2>Мои города ({savedLocations.length})</h2>
       {savedLocations.map((location) => (
-        <div key={location.id}>
+        <div key={location.id} className="saved-city">
           <h3>{location.name}</h3>
           {location.error && <p role="alert">{location.error}</p>}
 
@@ -196,15 +197,18 @@ export function App() {
                 : `${((location.weather.tempC * 9) / 5 + 32).toFixed(1)}°F`}
             </p>
           )}
-          <button onClick={() => handleRefreshCity(location)} disabled={refreshLocation !== null}>
-            {location.status === 'loading' ? 'Обновление...' : '↻ Обновить'}
-          </button>
-          <button
-            onClick={() => handleRemoveCity(location.id)}
-            disabled={location.status === 'loading'}
-          >
-            Удалить
-          </button>
+          <div className="action-buttons">
+            <button onClick={() => handleRefreshCity(location)} disabled={refreshLocation !== null}>
+              {location.status === 'loading' ? 'Обновление...' : '↻ Обновить'}
+            </button>
+
+            <button
+              onClick={() => handleRemoveCity(location.id)}
+              disabled={location.status === 'loading'}
+            >
+              Удалить
+            </button>
+          </div>
         </div>
       ))}
     </main>
