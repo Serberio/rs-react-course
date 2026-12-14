@@ -1,0 +1,74 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px;
+  font-family: Arial, sans-serif;
+}
+
+button,
+input,
+select {
+  height: 40px;
+  padding: 0 12px;
+  font-family: inherit;
+  font-size: 16px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 16px;
+}
+
+p {
+  margin: 8px 0;
+}
+.search-controls,
+.action-buttons {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.search-section {
+  margin-bottom: 24px;
+}
+
+.saved-city {
+  margin-bottom: 24px;
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.saved-city p {
+  margin: 12px 0;
+}
+
+main > h2 {
+  margin-top: 24px;
+}
+
+main > button {
+  margin: 12px 0;
+}
+main > button {
+  margin-left: 12px;
+}
+input + select {
+  margin-left: 12px;
+}
