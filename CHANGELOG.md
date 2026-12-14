@@ -145,3 +145,24 @@
 - **Decision & justification:** Selected Option B because errors should affect only the damaged component. This makes it easier to isolate errors while keeping the remaining application functional.
 - **Concepts explained:** Error Boundary, Class Components, componentDidCatch, getDerivedStateFromError, component isolation, Fallback UI.
 - **TODO:** Implement fallback rendering, recovery, error trigger, and automated tests.
+
+## 2026-12-14 — Testing strategy
+
+- **Options considered:** Behavior Testing and Implementation Testing.
+- **Decision & justification:** Selected Behavior Testing because each test focuses on a specific user action and its expected result.
+- **Concepts explained:** React Testing Library, user interactions, assertions, test isolation.
+- **TODO:** Test search, units, weather API, saved locations, persistence and Error Boundary.
+
+## 2026-12-14 — Unit testing and coverage improvement
+
+- **Did:** Expanded the test suite from 1 to 9 passing tests across two test files.
+- **Decision & justification:** Selected behavior testing to verify specific user actions and their expected results.
+- **Implemented tests:** Application rendering, city search, saving and removing locations, weather refresh, API error handling, Error Boundary recovery, imperial units and geocoding API.
+- **Concepts explained:** Vitest, React Testing Library, mocking, assertions, test isolation and code coverage.
+- **Coverage results:**
+  - Statements: 28.20% → 82.90%
+  - Branches: 12.50% → 65.00%
+  - Functions: 22.22% → 88.88%
+  - Lines: 28.97% → 85.98%
+- **Result:** All configured coverage thresholds are met.
+- **Deferred:** Detailed study of the implemented tests, additional custom hook tests, weather API error scenarios, stale response handling and UI improvements.
